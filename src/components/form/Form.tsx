@@ -43,7 +43,7 @@ export const Form = () => {
         insertMessage({ type: "bot", text: botMessage, lang: language });
         setLoading(false);
       })
-      .catch((error) => {
+      .catch((error: unknown) => {
         console.log(error);
         setLoading(false);
       });

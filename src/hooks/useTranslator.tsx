@@ -25,7 +25,7 @@ export const useTranslator = () => {
       }
 
       return completion.content;
-    } catch (err) {
+    } catch {
       return "Sorry I couldn't translate this text";
     }
   }

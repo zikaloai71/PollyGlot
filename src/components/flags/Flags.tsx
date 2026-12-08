@@ -14,7 +14,7 @@ export const Flags = () => {
       <img
         src={Arabic}
         alt="arabic language"
-        className={`${language === "ar_AR" && "activeFlag"} flag`}
+        className={`${language === "ar_AR" ? "activeFlag " : ""}flag`}
         onClick={() => {
           setLang("ar_AR");
         }}
@@ -22,7 +22,7 @@ export const Flags = () => {
       <img
         src={France}
         alt="french language"
-        className={`${language === "fr_XX" && "activeFlag"} flag`}
+        className={`${language === "fr_XX" ? "activeFlag " : ""}flag`}
         onClick={() => {
           setLang("fr_XX");
         }}
@@ -30,7 +30,7 @@ export const Flags = () => {
       <img
         src={Spain}
         alt="spanish language"
-        className={`${language === "es_XX" && "activeFlag"} flag`}
+        className={`${language === "es_XX" ? "activeFlag " : ""}flag`}
         onClick={() => {
           setLang("es_XX");
         }}
